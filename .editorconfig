@@ -23,5 +23,10 @@ trim_trailing_whitespace = false
 indent_size = 4
 indent_style = space
 
+[*.reg]
+charset = utf-16le
+end_of_line = crlf
+insert_final_newline = true
+
 [*.{yaml,yml}]
 indent_style = space
